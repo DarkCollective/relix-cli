@@ -108,7 +108,7 @@ dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
     packagingImplementation 'info.picocli:picocli-codegen:4.7.7'
-    packagingImplementation 'org.asciidoctor:asciidoctorj:3.0.1'
+    packagingImplementation 'org.asciidoctor:asciidoctorj:3.1.0'
 
     packageTestImplementation platform('org.junit:junit-bom:6.1.3')
     packageTestImplementation 'org.junit.jupiter:junit-jupiter'
