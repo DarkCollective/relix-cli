@@ -79,7 +79,7 @@ configurations {
 }
 
 // The H2 driver: the image bundles it, and the package tests write their database with it.
-def h2Driver = 'com.h2database:h2:2.5.252'
+def h2Driver = 'com.h2database:h2:2.6.260'
 
 dependencies {
     // The engine, for the command and the library its embed API is.
